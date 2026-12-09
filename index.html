@@ -190,6 +190,7 @@ section{margin:40px 0 0}
   margin:0 0 10px;padding:9px;background:#0A0A0A;border:1px solid rgba(216,182,87,.34);
 }
 .disco iframe{display:block;width:100%;border:0;border-radius:8px;background:#0A0A0A}
+.disco iframe + iframe{margin-top:8px}
 .disco figcaption{
   font-family:var(--display);font-weight:800;text-transform:uppercase;
   font-size:12px;letter-spacing:.3em;color:var(--oro-d);padding:9px 4px 2px;
@@ -475,28 +476,6 @@ a:focus-visible,label:focus-visible{outline:2px solid var(--oro-l);outline-offse
     </ul>
   </section>
 
-  <!-- ============ ASCOLTA ============ -->
-  <section aria-labelledby="t-ascolta">
-    <div class="titolo">
-      <span class="mini" aria-hidden="true"><b style="height:70%"></b><b style="height:36%"></b><b style="height:100%"></b></span>
-      <h2 id="t-ascolta"><span class="l-it">Ascolta</span><span class="l-en" lang="en">Listen</span><span class="l-es" lang="es">Escucha</span></h2>
-    </div>
-
-    <figure class="disco taglio">
-      <iframe src="https://open.spotify.com/embed/track/1mLa0kP0G0sL9G1BAwOrOM?theme=0"
-              height="152" loading="lazy" title="ATTENZIONE su Spotify"
-              allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-      <figcaption>ATTENZIONE — <span class="l-it">singolo</span><span class="l-en" lang="en">single</span><span class="l-es" lang="es">sencillo</span></figcaption>
-    </figure>
-
-    <figure class="disco taglio">
-      <iframe src="https://open.spotify.com/embed/album/1Uh7OkvhWfRw3gPUygAiOr?theme=0"
-              height="352" loading="lazy" title="ONLY MONEY RECORDS VOL.1 su Spotify"
-              allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-      <figcaption>Only Money Records Vol.1 — <span class="l-it">album</span><span class="l-en" lang="en">album</span><span class="l-es" lang="es">álbum</span></figcaption>
-    </figure>
-  </section>
-
   <!-- ============ ARTISTI ============ -->
   <section aria-labelledby="t-artisti">
     <div class="titolo">
@@ -536,6 +515,41 @@ a:focus-visible,label:focus-visible{outline:2px solid var(--oro-l);outline-offse
       <p class="l-es" lang="es">Only Money Records nace en 2024 de la unión de Tony Money RD, RARA e Ibra DBB, unidos por la misma visión artística y por la ambición de dejar una huella imborrable en la escena. Más que un colectivo, la formación representa un verdadero movimiento guiado por la voluntad de llevar al oyente un sonido revolucionario, potente y sin filtros.</p>
       <p class="l-es" lang="es">En el centro de su proyecto está la búsqueda constante de la <span class="way">Nuova Way</span>, una actitud fresca e innovadora capaz de fundir estilos distintos en una única identidad arrolladora. Con una sinergia natural entre los tres componentes, el grupo une letras directas, producciones de vanguardia y una energía contagiosa. ¡Only Money Records está lista para redefinir las reglas del juego y conquistar el espacio que se merece!</p>
     </div>
+  </section>
+
+  <!-- ============ ASCOLTA ============ -->
+  <section aria-labelledby="t-ascolta">
+    <div class="titolo">
+      <span class="mini" aria-hidden="true"><b style="height:70%"></b><b style="height:36%"></b><b style="height:100%"></b></span>
+      <h2 id="t-ascolta"><span class="l-it">Ascolta</span><span class="l-en" lang="en">Listen</span><span class="l-es" lang="es">Escucha</span></h2>
+    </div>
+
+    <figure class="disco taglio">
+      <iframe src="https://open.spotify.com/embed/track/1mLa0kP0G0sL9G1BAwOrOM?theme=0"
+              height="152" loading="lazy" title="ATTENZIONE su Spotify"
+              allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <figcaption>ATTENZIONE — <span class="l-it">singolo</span><span class="l-en" lang="en">single</span><span class="l-es" lang="es">sencillo</span></figcaption>
+    </figure>
+
+    <figure class="disco taglio">
+      <!-- brani dell'album in ordine inverso: ultimo brano in alto -->
+      <iframe src="https://open.spotify.com/embed/track/3LNTgVWMxZY1w85mLI4qtV?theme=0"
+              height="80" loading="lazy" title="NSI su Spotify"
+              allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <iframe src="https://open.spotify.com/embed/track/3nIckH1AREqSGSIsihADPw?theme=0"
+              height="80" loading="lazy" title="NO STOP su Spotify"
+              allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <iframe src="https://open.spotify.com/embed/track/3rJz653EQYfokDb6Qpfbv8?theme=0"
+              height="80" loading="lazy" title="BYSTANDERS su Spotify"
+              allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <iframe src="https://open.spotify.com/embed/track/6bzEbKrWhjHx8BHcQlKtHO?theme=0"
+              height="80" loading="lazy" title="ADDIO su Spotify"
+              allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <iframe src="https://open.spotify.com/embed/track/0F0hfWSAurApySnb6IDELl?theme=0"
+              height="80" loading="lazy" title="FILM su Spotify"
+              allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      <figcaption>Only Money Records Vol.1 — <span class="l-it">album</span><span class="l-en" lang="en">album</span><span class="l-es" lang="es">álbum</span></figcaption>
+    </figure>
   </section>
 
   <!-- ====== SEZIONI DA ACCENDERE QUANDO ARRIVANO I CONTENUTI ======
